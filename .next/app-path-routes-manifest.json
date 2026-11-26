@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/api/contact/route": "/api/contact",
+  "/opengraph-image/route": "/opengraph-image",
+  "/order/page": "/order",
+  "/page": "/",
+  "/portfolio/page": "/portfolio",
+  "/pricing/page": "/pricing",
+  "/robots.txt/route": "/robots.txt",
+  "/services/page": "/services",
+  "/sitemap.xml/route": "/sitemap.xml"
+}
