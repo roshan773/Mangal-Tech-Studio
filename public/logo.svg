@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <rect width="48" height="48" rx="12" fill="#0B2E23" />
+  <rect x="0.5" y="0.5" width="47" height="47" rx="11.5" stroke="#F4EEE1" stroke-opacity="0.15" />
+  <!-- Letter M -->
+  <path d="M14 33V17L24 27L34 17V33" stroke="#F4EEE1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Four-point spark in accent amber/orange #F28C28 -->
+  <path d="M36 10C36 12.5 37.5 14 40 14C37.5 14 36 15.5 36 18C36 15.5 34.5 14 32 14C34.5 14 36 12.5 36 10Z" fill="#F28C28" />
+</svg>

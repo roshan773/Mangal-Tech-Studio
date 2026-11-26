@@ -1,48 +1,43 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./content/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
     extend: {
       colors: {
-        evergreen: {
-          DEFAULT: '#123B32',
-          light: '#1B5448',
-          dark: '#0C2721',
+        forest: {
+          darkest: "#07201A",
+          DEFAULT: "#0B2E23",
+          light: "#0F3D2E",
+          surface: "#0D3529",
         },
-        ivory: {
-          DEFAULT: '#F4F0E6',
-          light: '#FAF8F3',
-          dark: '#E8E1D1',
+        cream: {
+          DEFAULT: "#F4EEE1",
+          muted: "rgba(244, 238, 225, 0.7)",
+          dim: "rgba(244, 238, 225, 0.15)",
         },
-        copper: {
-          DEFAULT: '#C47A4A',
-          hover: '#B2683A',
-          light: '#DE996D',
-          dark: '#9E5B31',
-        },
-        charcoal: {
-          DEFAULT: '#252820',
-          light: '#3C4035',
-          muted: '#5F6355',
+        accent: {
+          DEFAULT: "#F28C28",
+          hover: "#E07A19",
+          glow: "rgba(242, 140, 40, 0.25)",
         },
       },
       fontFamily: {
-        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
-        sans: ['Inter', 'sans-serif'],
+        serif: ["var(--font-serif)", "Playfair Display", "Georgia", "serif"],
+        sans: ["var(--font-sans)", "Inter", "system-ui", "sans-serif"],
       },
-      boxShadow: {
-        'subtle': '0 4px 20px -2px rgba(18, 59, 50, 0.05)',
-        'premium': '0 10px 30px -4px rgba(18, 59, 50, 0.08), 0 4px 10px -2px rgba(18, 59, 50, 0.04)',
-        'hover': '0 20px 40px -6px rgba(18, 59, 50, 0.12), 0 8px 16px -4px rgba(18, 59, 50, 0.06)',
+      maxWidth: {
+        content: "1200px",
       },
       borderRadius: {
-        'refined': '4px',
-        'subtle': '8px',
-      }
+        card: "12px",
+        pill: "9999px",
+      },
     },
   },
   plugins: [],
-}
+};
